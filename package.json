@@ -1,0 +1,23 @@
+
+{
+  "name": "beast-public-benefits-modernization-engine",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A modular public-benefits navigation, case coordination, provider referral, and resource allocation engine.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts",
+    "test:core": "tsx --test tests/BenefitsEngine.test.ts",
+    "clean": "node -e \"import('node:fs').then(fs => fs.rmSync('dist', { recursive: true, force: true }))\""
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.4",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  }
+}
